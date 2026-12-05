@@ -13,7 +13,7 @@
     "targets": {
       "sl": 776.33,
       "tp1": 677.83,
-      "tp2": 628.58,
+      "tp2": 628.57,
       "tp3": 579.32
     },
     "last_date": "2026-12-04",
@@ -48,13 +48,13 @@
     "strength": "قوي",
     "cloud_color": "حمراء",
     "cloud_phase": "مستمرة",
-    "volume_status": "ضعيف",
+    "volume_status": "متوسط",
     "recommendation": "اتجاه محتمل مع الحذر",
     "targets": {
-      "sl": 486.25,
-      "tp1": 416.03,
-      "tp2": 380.92,
-      "tp3": 345.8
+      "sl": 486.31,
+      "tp1": 415.97,
+      "tp2": 380.81,
+      "tp3": 345.64
     },
     "last_date": "2026-12-04",
     "timeframe": "Daily (1D)"

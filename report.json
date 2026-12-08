@@ -1,27 +1,27 @@
 [
   {
     "ticker": "MU",
-    "price": 671.07,
+    "price": 678.12,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
     "line_val": 965.62,
     "strength": "قوي",
     "cloud_color": "حمراء",
     "cloud_phase": "مستمرة",
-    "volume_status": "ضعيف",
+    "volume_status": "متوسط",
     "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 720.72,
-      "tp1": 621.42,
-      "tp2": 571.78,
-      "tp3": 522.13
+      "sl": 727.77,
+      "tp1": 628.47,
+      "tp2": 578.83,
+      "tp3": 529.18
     },
     "last_date": "2026-12-07",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AVGO",
-    "price": 307.77,
+    "price": 310.22,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
     "line_val": 370.69,
@@ -31,17 +31,17 @@
     "volume_status": "ضعيف",
     "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 324.23,
-      "tp1": 291.31,
-      "tp2": 274.85,
-      "tp3": 258.4
+      "sl": 326.68,
+      "tp1": 293.76,
+      "tp2": 277.3,
+      "tp3": 260.85
     },
     "last_date": "2026-12-07",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AMD",
-    "price": 426.29,
+    "price": 428.69,
     "direction": "يقترب من خط مقاومة",
     "line_type": "مقاومة",
     "line_val": 454.86,
@@ -51,30 +51,30 @@
     "volume_status": "ضعيف",
     "recommendation": "اتجاه محتمل مع الحذر",
     "targets": {
-      "sl": 460.7,
-      "tp1": 391.89,
-      "tp2": 357.48,
-      "tp3": 323.08
+      "sl": 463.1,
+      "tp1": 394.29,
+      "tp2": 359.88,
+      "tp3": 325.48
     },
     "last_date": "2026-12-07",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "NVDA",
-    "price": 129.5,
+    "price": 130.87,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
     "line_val": 190.4,
     "strength": "قوي",
     "cloud_color": "حمراء",
     "cloud_phase": "مستمرة",
-    "volume_status": "ضعيف",
+    "volume_status": "متوسط",
     "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 138.1,
-      "tp1": 120.9,
-      "tp2": 112.29,
-      "tp3": 103.69
+      "sl": 139.47,
+      "tp1": 122.27,
+      "tp2": 113.66,
+      "tp3": 105.06
     },
     "last_date": "2026-12-07",
     "timeframe": "Daily (1D)"

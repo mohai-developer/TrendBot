@@ -1,47 +1,47 @@
 [
   {
     "ticker": "MU",
-    "price": 730.68,
+    "price": 739.08,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
     "line_val": 967.76,
     "strength": "قوي",
     "cloud_color": "حمراء",
     "cloud_phase": "مستمرة",
-    "volume_status": "ضعيف",
+    "volume_status": "متوسط",
     "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 781.05,
-      "tp1": 680.32,
-      "tp2": 629.95,
-      "tp3": 579.58
+      "sl": 789.46,
+      "tp1": 688.7,
+      "tp2": 638.33,
+      "tp3": 587.95
     },
     "last_date": "2026-12-09",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AVGO",
-    "price": 312.79,
-    "direction": "يقترب من خط مقاومة",
-    "line_type": "مقاومة",
-    "line_val": 343.41,
+    "price": 316.37,
+    "direction": "كسر هبوطاً خط دعم",
+    "line_type": "دعم",
+    "line_val": 370.96,
     "strength": "قوي",
     "cloud_color": "خضراء",
     "cloud_phase": "مستمرة",
-    "volume_status": "ضعيف",
+    "volume_status": "متوسط",
     "recommendation": "اتجاه محتمل مع الحذر",
     "targets": {
-      "sl": 328.26,
-      "tp1": 297.32,
-      "tp2": 281.86,
-      "tp3": 266.39
+      "sl": 332.15,
+      "tp1": 300.59,
+      "tp2": 284.82,
+      "tp3": 269.04
     },
     "last_date": "2026-12-09",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AMD",
-    "price": 433.76,
+    "price": 437.85,
     "direction": "يقترب من خط مقاومة",
     "line_type": "مقاومة",
     "line_val": 452.52,
@@ -51,17 +51,17 @@
     "volume_status": "ضعيف",
     "recommendation": "اتجاه محتمل مع الحذر",
     "targets": {
-      "sl": 466.3,
-      "tp1": 401.22,
-      "tp2": 368.69,
-      "tp3": 336.15
+      "sl": 470.39,
+      "tp1": 405.31,
+      "tp2": 372.76,
+      "tp3": 340.22
     },
     "last_date": "2026-12-09",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "NVDA",
-    "price": 132.62,
+    "price": 132.82,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
     "line_val": 190.42,
@@ -71,9 +71,9 @@
     "volume_status": "ضعيف",
     "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 140.63,
-      "tp1": 124.61,
-      "tp2": 116.6,
+      "sl": 140.9,
+      "tp1": 124.74,
+      "tp2": 116.66,
       "tp3": 108.58
     },
     "last_date": "2026-12-09",

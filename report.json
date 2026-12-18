@@ -1,7 +1,7 @@
 [
   {
     "ticker": "MU",
-    "price": 835.88,
+    "price": 859.81,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
     "line_val": 974.18,
@@ -11,70 +11,70 @@
     "volume_status": "متوسط",
     "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 881.14,
-      "tp1": 790.63,
-      "tp2": 745.37,
-      "tp3": 700.12
+      "sl": 906.07,
+      "tp1": 813.55,
+      "tp2": 767.3,
+      "tp3": 721.04
     },
     "last_date": "2026-12-17",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AVGO",
-    "price": 384.02,
+    "price": 389.05,
     "direction": "يتراجع نحو خط دعم",
     "line_type": "دعم",
     "line_val": 371.78,
     "strength": "قوي",
     "cloud_color": "خضراء",
-    "cloud_phase": "اقتراب انتهاء",
+    "cloud_phase": "مستمرة",
     "volume_status": "متوسط",
     "recommendation": "اتجاه محتمل مع الحذر",
     "targets": {
-      "sl": 398.51,
-      "tp1": 369.54,
-      "tp2": 355.05,
-      "tp3": 340.57
+      "sl": 403.68,
+      "tp1": 374.42,
+      "tp2": 359.8,
+      "tp3": 345.17
     },
     "last_date": "2026-12-17",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AMD",
-    "price": 499.6,
-    "direction": "اخترق صعوداً خط مقاومة",
-    "line_type": "مقاومة",
-    "line_val": 445.5,
+    "price": 507.18,
+    "direction": "يتراجع نحو خط دعم",
+    "line_type": "دعم",
+    "line_val": 486.74,
     "strength": "قوي",
     "cloud_color": "حمراء",
     "cloud_phase": "مستمرة",
-    "volume_status": "ضعيف",
-    "recommendation": "اتجاه محتمل مع الحذر",
+    "volume_status": "متوسط",
+    "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 474.43,
-      "tp1": 524.77,
-      "tp2": 549.94,
-      "tp3": 575.1
+      "sl": 532.67,
+      "tp1": 481.69,
+      "tp2": 456.2,
+      "tp3": 430.71
     },
     "last_date": "2026-12-17",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "NVDA",
-    "price": 137.4,
+    "price": 137.77,
     "direction": "يتداول بين الدعم والمقاومة",
     "line_type": "دعم ومقاومة",
-    "line_val": 137.4,
+    "line_val": 137.77,
     "strength": "ضعيف",
     "cloud_color": "حمراء",
     "cloud_phase": "مستمرة",
     "volume_status": "متوسط",
     "recommendation": "تذبذب بدون اتجاه واضح",
     "targets": {
-      "sl": 143.08,
-      "tp1": 131.72,
-      "tp2": 126.04,
-      "tp3": 120.36
+      "sl": 143.45,
+      "tp1": 132.09,
+      "tp2": 126.41,
+      "tp3": 120.73
     },
     "last_date": "2026-12-17",
     "timeframe": "Daily (1D)"

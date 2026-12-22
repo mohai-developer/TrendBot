@@ -1,7 +1,7 @@
 [
   {
     "ticker": "MU",
-    "price": 793.33,
+    "price": 800.0,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
     "line_val": 976.33,
@@ -11,37 +11,37 @@
     "volume_status": "ضعيف",
     "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 839.71,
-      "tp1": 746.95,
-      "tp2": 700.57,
-      "tp3": 654.19
+      "sl": 846.43,
+      "tp1": 753.57,
+      "tp2": 707.13,
+      "tp3": 660.7
     },
     "last_date": "2026-12-21",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AVGO",
-    "price": 395.11,
+    "price": 399.79,
     "direction": "يتراجع نحو خط دعم",
     "line_type": "دعم",
-    "line_val": 372.06,
+    "line_val": 371.37,
     "strength": "قوي",
     "cloud_color": "خضراء",
     "cloud_phase": "مستمرة",
     "volume_status": "ضعيف",
     "recommendation": "اتجاه محتمل مع الحذر",
     "targets": {
-      "sl": 409.68,
-      "tp1": 380.55,
-      "tp2": 365.99,
-      "tp3": 351.43
+      "sl": 414.33,
+      "tp1": 385.25,
+      "tp2": 370.71,
+      "tp3": 356.17
     },
     "last_date": "2026-12-21",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AMD",
-    "price": 498.93,
+    "price": 504.94,
     "direction": "يتراجع نحو خط دعم",
     "line_type": "دعم",
     "line_val": 488.01,
@@ -51,30 +51,30 @@
     "volume_status": "ضعيف",
     "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 524.47,
-      "tp1": 473.39,
-      "tp2": 447.84,
-      "tp3": 422.3
+      "sl": 530.48,
+      "tp1": 479.4,
+      "tp2": 453.85,
+      "tp3": 428.31
     },
     "last_date": "2026-12-21",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "NVDA",
-    "price": 140.92,
+    "price": 141.44,
     "direction": "يتداول بين الدعم والمقاومة",
     "line_type": "دعم ومقاومة",
-    "line_val": 140.92,
+    "line_val": 141.44,
     "strength": "ضعيف",
     "cloud_color": "حمراء",
     "cloud_phase": "مستمرة",
     "volume_status": "ضعيف",
     "recommendation": "تذبذب بدون اتجاه واضح",
     "targets": {
-      "sl": 146.74,
-      "tp1": 135.1,
-      "tp2": 129.28,
-      "tp3": 123.46
+      "sl": 147.26,
+      "tp1": 135.62,
+      "tp2": 129.8,
+      "tp3": 123.98
     },
     "last_date": "2026-12-21",
     "timeframe": "Daily (1D)"

@@ -1,82 +1,82 @@
 [
   {
     "ticker": "MU",
-    "price": 800.0,
+    "price": 767.01,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
-    "line_val": 976.33,
+    "line_val": 977.4,
     "strength": "قوي",
-    "cloud_color": "حمراء",
-    "cloud_phase": "مستمرة",
+    "cloud_color": "خضراء",
+    "cloud_phase": "بداية تكون",
     "volume_status": "ضعيف",
-    "recommendation": "احتمال قوي لاستمرار الاتجاه",
+    "recommendation": "اتجاه محتمل مع الحذر",
     "targets": {
-      "sl": 846.43,
-      "tp1": 753.57,
-      "tp2": 707.13,
-      "tp3": 660.7
+      "sl": 812.16,
+      "tp1": 721.86,
+      "tp2": 676.71,
+      "tp3": 631.56
     },
-    "last_date": "2026-12-21",
+    "last_date": "2026-12-22",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AVGO",
-    "price": 399.79,
+    "price": 383.65,
     "direction": "يتراجع نحو خط دعم",
     "line_type": "دعم",
-    "line_val": 371.37,
+    "line_val": 371.51,
     "strength": "قوي",
     "cloud_color": "خضراء",
     "cloud_phase": "مستمرة",
     "volume_status": "ضعيف",
     "recommendation": "اتجاه محتمل مع الحذر",
     "targets": {
-      "sl": 414.33,
-      "tp1": 385.25,
-      "tp2": 370.71,
-      "tp3": 356.17
+      "sl": 398.22,
+      "tp1": 369.08,
+      "tp2": 354.51,
+      "tp3": 339.93
     },
-    "last_date": "2026-12-21",
+    "last_date": "2026-12-22",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AMD",
-    "price": 504.94,
-    "direction": "يتراجع نحو خط دعم",
+    "price": 467.46,
+    "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
-    "line_val": 488.01,
+    "line_val": 488.64,
     "strength": "قوي",
     "cloud_color": "حمراء",
     "cloud_phase": "مستمرة",
     "volume_status": "ضعيف",
     "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 530.48,
-      "tp1": 479.4,
-      "tp2": 453.85,
-      "tp3": 428.31
+      "sl": 492.94,
+      "tp1": 441.97,
+      "tp2": 416.49,
+      "tp3": 391.01
     },
-    "last_date": "2026-12-21",
+    "last_date": "2026-12-22",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "NVDA",
-    "price": 141.44,
+    "price": 134.35,
     "direction": "يتداول بين الدعم والمقاومة",
     "line_type": "دعم ومقاومة",
-    "line_val": 141.44,
+    "line_val": 134.35,
     "strength": "ضعيف",
     "cloud_color": "حمراء",
     "cloud_phase": "مستمرة",
     "volume_status": "ضعيف",
     "recommendation": "تذبذب بدون اتجاه واضح",
     "targets": {
-      "sl": 147.26,
-      "tp1": 135.62,
-      "tp2": 129.8,
-      "tp3": 123.98
+      "sl": 140.05,
+      "tp1": 128.65,
+      "tp2": 122.95,
+      "tp3": 117.25
     },
-    "last_date": "2026-12-21",
+    "last_date": "2026-12-22",
     "timeframe": "Daily (1D)"
   }
 ]

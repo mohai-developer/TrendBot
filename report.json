@@ -1,7 +1,7 @@
 [
   {
     "ticker": "MU",
-    "price": 763.2,
+    "price": 771.03,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
     "line_val": 977.4,
@@ -11,17 +11,17 @@
     "volume_status": "ضعيف",
     "recommendation": "اتجاه محتمل مع الحذر",
     "targets": {
-      "sl": 807.94,
-      "tp1": 718.46,
-      "tp2": 673.72,
-      "tp3": 628.97
+      "sl": 815.77,
+      "tp1": 726.29,
+      "tp2": 681.55,
+      "tp3": 636.8
     },
     "last_date": "2026-12-23",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AVGO",
-    "price": 395.46,
+    "price": 399.65,
     "direction": "يتداول بين الدعم والمقاومة",
     "line_type": "دعم ومقاومة",
     "line_val": 418.79,
@@ -31,17 +31,17 @@
     "volume_status": "ضعيف",
     "recommendation": "اتجاه محتمل مع الحذر",
     "targets": {
-      "sl": 410.36,
-      "tp1": 380.56,
-      "tp2": 365.66,
-      "tp3": 350.75
+      "sl": 414.74,
+      "tp1": 384.56,
+      "tp2": 369.47,
+      "tp3": 354.37
     },
     "last_date": "2026-12-23",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AMD",
-    "price": 474.08,
+    "price": 487.62,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
     "line_val": 488.64,
@@ -51,30 +51,30 @@
     "volume_status": "ضعيف",
     "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 499.27,
-      "tp1": 448.89,
-      "tp2": 423.7,
-      "tp3": 398.51
+      "sl": 513.54,
+      "tp1": 461.7,
+      "tp2": 435.78,
+      "tp3": 409.87
     },
     "last_date": "2026-12-23",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "NVDA",
-    "price": 135.6,
+    "price": 140.81,
     "direction": "يتداول بين الدعم والمقاومة",
     "line_type": "دعم ومقاومة",
-    "line_val": 135.6,
+    "line_val": 140.81,
     "strength": "ضعيف",
     "cloud_color": "حمراء",
     "cloud_phase": "مستمرة",
     "volume_status": "ضعيف",
     "recommendation": "تذبذب بدون اتجاه واضح",
     "targets": {
-      "sl": 141.34,
-      "tp1": 129.87,
-      "tp2": 124.14,
-      "tp3": 118.41
+      "sl": 146.87,
+      "tp1": 134.75,
+      "tp2": 128.7,
+      "tp3": 122.64
     },
     "last_date": "2026-12-23",
     "timeframe": "Daily (1D)"

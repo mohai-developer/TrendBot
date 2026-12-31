@@ -1,7 +1,7 @@
 [
   {
     "ticker": "MU",
-    "price": 685.18,
+    "price": 680.03,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
     "line_val": 983.63,
@@ -11,37 +11,37 @@
     "volume_status": "ضعيف",
     "recommendation": "اتجاه محتمل مع الحذر",
     "targets": {
-      "sl": 721.35,
-      "tp1": 649.01,
-      "tp2": 612.83,
-      "tp3": 576.66
+      "sl": 716.91,
+      "tp1": 643.15,
+      "tp2": 606.26,
+      "tp3": 569.38
     },
     "last_date": "2026-12-31",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AVGO",
-    "price": 387.94,
+    "price": 386.85,
     "direction": "يتداول بين الدعم والمقاومة",
     "line_type": "دعم ومقاومة",
-    "line_val": 387.94,
+    "line_val": 386.85,
     "strength": "ضعيف",
     "cloud_color": "خضراء",
     "cloud_phase": "مستمرة",
     "volume_status": "ضعيف",
     "recommendation": "تذبذب بدون اتجاه واضح",
     "targets": {
-      "sl": 401.11,
-      "tp1": 374.77,
-      "tp2": 361.59,
-      "tp3": 348.42
+      "sl": 400.08,
+      "tp1": 373.62,
+      "tp2": 360.39,
+      "tp3": 347.16
     },
     "last_date": "2026-12-31",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "AMD",
-    "price": 463.12,
+    "price": 466.37,
     "direction": "كسر هبوطاً خط دعم",
     "line_type": "دعم",
     "line_val": 492.44,
@@ -51,30 +51,30 @@
     "volume_status": "ضعيف",
     "recommendation": "احتمال قوي لاستمرار الاتجاه",
     "targets": {
-      "sl": 484.6,
-      "tp1": 441.64,
-      "tp2": 420.16,
-      "tp3": 398.68
+      "sl": 488.05,
+      "tp1": 444.69,
+      "tp2": 423.02,
+      "tp3": 401.34
     },
     "last_date": "2026-12-31",
     "timeframe": "Daily (1D)"
   },
   {
     "ticker": "NVDA",
-    "price": 135.06,
+    "price": 134.85,
     "direction": "يتداول بين الدعم والمقاومة",
     "line_type": "دعم ومقاومة",
-    "line_val": 135.06,
+    "line_val": 134.85,
     "strength": "ضعيف",
     "cloud_color": "حمراء",
     "cloud_phase": "مستمرة",
     "volume_status": "ضعيف",
     "recommendation": "تذبذب بدون اتجاه واضح",
     "targets": {
-      "sl": 140.22,
-      "tp1": 129.9,
-      "tp2": 124.74,
-      "tp3": 119.58
+      "sl": 140.08,
+      "tp1": 129.62,
+      "tp2": 124.4,
+      "tp3": 119.17
     },
     "last_date": "2026-12-31",
     "timeframe": "Daily (1D)"
